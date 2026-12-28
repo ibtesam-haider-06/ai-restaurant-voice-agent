@@ -1,4 +1,10 @@
-# Restaurant Voice Agent
+# AI Restaurant Voice Agent
+
+| Name | Enrollment |
+|---|---|
+| Ibtesam Haider Cheema | 02-136232-020 |
+
+BS Artificial Intelligence, Bahria University Karachi Campus · **[Project report (PDF)](<AI Restaurant Voice Agent - Ibtesam Haider Cheema - 02-136232-020.pdf>)**
 
 A prototype AI phone assistant for a restaurant. It answers calls in Urdu and
 English, takes orders and table bookings, and saves each confirmed one to a Google
